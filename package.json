@@ -1,0 +1,19 @@
+{
+    "name": "calculadora-consola",
+    "version": "1.0.0",
+    "description": "CLI Calculator v2.0 - Calculadora interactiva por consola desarrollada con JavaScript y Node.js.",
+    "main": "src/calculadora.js",
+    "scripts": {
+        "start": "node src/calculadora.js"
+    },
+    "keywords": [
+        "javascript",
+        "nodejs",
+        "calculadora",
+        "cli",
+        "consola",
+        "matematicas"
+    ],
+    "author": "Jhonny Tito Castro",
+    "license": "ISC"
+}
